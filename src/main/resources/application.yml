@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: root
+
+
+jwt:
+  secret: N85HFhgfiD8932BDSUjhdsga632GH89Fvfdsy37GH4Hdfws37SDFD98FVS78
+  exptime: 1800000
