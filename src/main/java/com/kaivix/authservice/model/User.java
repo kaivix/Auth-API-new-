@@ -21,11 +21,11 @@ public class User implements UserDetails {
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
     private Long id;
     @Column(nullable = false)
+    private String nickname;
+    @Column(unique = true, nullable = false)
     private String username;
     @Column(nullable = false)
     private String password;
-    @Transient
-    private String confirmPassword;
     @ManyToOne(fetch = FetchType.EAGER)
     @JoinColumn(name = "role_id")
     private Role role;

@@ -11,5 +11,5 @@ spring:
 
 
 jwt:
-  secret: N85HFhgfiD8932BDSUjhdsga632GH89Fvfdsy37GH4Hdfws37SDFD98FVS78
+  secret: N85HFhgfiD8932BDSUjhdsga632GH89Fvfdsy37GH4Hdfws37SDFD98FVS78DF37DS
   exptime: 1800000
