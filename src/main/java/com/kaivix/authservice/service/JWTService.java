@@ -23,8 +23,7 @@ import java.util.stream.Collectors;
 public class JWTService {
     @Value("${jwt.secret}")
     private String SECRET;
-    @Value("${jwt.exptime}")
-    private Long EXPTIME;
+    private Long EXPTIME = 18_000_000L;
 
     //Generate JWT with username
     public String generateToken(UserDetails userDetails) {
